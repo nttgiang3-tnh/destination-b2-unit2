@@ -69,6 +69,54 @@ function fcSpeakSet(id){const idx=FCSETS[id][fcState[id]||0];const u=new SpeechS
 </script>
 
 <div id="tasks"></div>
+<style>
+.shsp{margin:34px 0;padding:26px;border:3px solid #0e7c86;border-radius:20px;background:#f2fbfc;font-size:20px;line-height:1.55}
+.shsp h2{font-size:34px;margin:0 0 8px;color:#075e66}.shsp h3{font-size:26px;margin:26px 0 10px;color:#075e66}
+.shsp .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.shsp .card{background:#fff;border:2px solid #bfe3e7;border-radius:16px;padding:16px}
+.shsp .w{font-size:27px;font-weight:800;color:#b03a2e}.shsp .ipa{color:#555}.shsp .vn{font-weight:700;color:#075e66}
+.shsp button{font-size:18px;font-weight:700;border:0;border-radius:999px;padding:10px 16px;margin:8px 6px 0 0;cursor:pointer;background:#0e7c86;color:#fff}
+.shsp button.mic{background:#c0392b}.shsp button.alt{background:#f39c12;color:#222}
+.shsp .res{min-height:28px;margin-top:8px;font-weight:700}.shsp .sent{font-size:23px;font-weight:700}
+.shsp .box{background:#fff;border-left:8px solid #f39c12;border-radius:12px;padding:16px 20px;margin:12px 0}
+.shsp .model{display:none;background:#fff8e6;border:2px dashed #f39c12;border-radius:14px;padding:18px}
+.shsp .transcript{background:#fff;border:2px solid #bfe3e7;border-radius:14px;padding:16px;min-height:70px;white-space:pre-wrap}
+@media(max-width:640px){.shsp{padding:18px}.shsp h2{font-size:28px}}
+</style><section class="shsp" id="shadowing-speaking">
+<h2>🎤 Shadowing &amp; Speaking</h2>
+<p><b>Shadowing:</b> nghe mẫu Anh–Anh, rồi bấm micro đọc lại. Đạt từ <b>80%</b> là tốt. <b>Speaking:</b> nói 1–2 phút về chủ đề, dùng gợi ý ý tưởng và cấu trúc bên dưới.</p>
+<h3>1. Shadowing Words — Đọc theo từ</h3><div class="grid"><div class="card"><div class="w">journey</div><div class="ipa">/ˈdʒɜːni/</div><div class="vn">hành trình</div><button data-say="journey">🔊 Listen</button><button class="mic" data-shadow="journey">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">voyage</div><div class="ipa">/ˈvɔɪɪdʒ/</div><div class="vn">chuyến đi biển dài</div><button data-say="voyage">🔊 Listen</button><button class="mic" data-shadow="voyage">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">excursion</div><div class="ipa">/ɪkˈskɜːʃn/</div><div class="vn">chuyến tham quan ngắn</div><button data-say="excursion">🔊 Listen</button><button class="mic" data-shadow="excursion">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">destination</div><div class="ipa">/ˌdestɪˈneɪʃn/</div><div class="vn">điểm đến</div><button data-say="destination">🔊 Listen</button><button class="mic" data-shadow="destination">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">departure</div><div class="ipa">/dɪˈpɑːtʃə(r)/</div><div class="vn">sự khởi hành</div><button data-say="departure">🔊 Listen</button><button class="mic" data-shadow="departure">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">accommodation</div><div class="ipa">/əˌkɒməˈdeɪʃn/</div><div class="vn">nơi ở</div><button data-say="accommodation">🔊 Listen</button><button class="mic" data-shadow="accommodation">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">luggage</div><div class="ipa">/ˈlʌɡɪdʒ/</div><div class="vn">hành lí</div><button data-say="luggage">🔊 Listen</button><button class="mic" data-shadow="luggage">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">sightseeing</div><div class="ipa">/ˈsaɪtsiːɪŋ/</div><div class="vn">tham quan ngắm cảnh</div><button data-say="sightseeing">🔊 Listen</button><button class="mic" data-shadow="sightseeing">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">fare</div><div class="ipa">/feə(r)/</div><div class="vn">tiền vé</div><button data-say="fare">🔊 Listen</button><button class="mic" data-shadow="fare">🎤 Đọc từ này</button><div class="res"></div></div><div class="card"><div class="w">passenger</div><div class="ipa">/ˈpæsɪndʒə(r)/</div><div class="vn">hành khách</div><button data-say="passenger">🔊 Listen</button><button class="mic" data-shadow="passenger">🎤 Đọc từ này</button><div class="res"></div></div></div>
+<h3>2. Shadowing Sentences — Đọc theo câu</h3><div class="grid"><div class="card"><div class="sent">Our journey to the coast took almost six hours by train.</div><button data-say="Our journey to the coast took almost six hours by train.">🔊 Listen</button><button class="mic" data-shadow="Our journey to the coast took almost six hours by train.">🎤 Đọc câu này</button><div class="res"></div></div><div class="card"><div class="sent">We booked our accommodation before we left home.</div><button data-say="We booked our accommodation before we left home.">🔊 Listen</button><button class="mic" data-shadow="We booked our accommodation before we left home.">🎤 Đọc câu này</button><div class="res"></div></div><div class="card"><div class="sent">The excursion included a visit to the old castle.</div><button data-say="The excursion included a visit to the old castle.">🔊 Listen</button><button class="mic" data-shadow="The excursion included a visit to the old castle.">🎤 Đọc câu này</button><div class="res"></div></div><div class="card"><div class="sent">Passengers must arrive at the station before departure.</div><button data-say="Passengers must arrive at the station before departure.">🔊 Listen</button><button class="mic" data-shadow="Passengers must arrive at the station before departure.">🎤 Đọc câu này</button><div class="res"></div></div><div class="card"><div class="sent">Sightseeing is the best way to discover a new city.</div><button data-say="Sightseeing is the best way to discover a new city.">🔊 Listen</button><button class="mic" data-shadow="Sightseeing is the best way to discover a new city.">🎤 Đọc câu này</button><div class="res"></div></div></div>
+<h3>3. Speaking — Nói 1 chủ đề</h3>
+<div class="box"><b>Topic:</b> Talk about a journey you remember well.</div>
+<div class="box"><b>💡 Ideas — Gợi ý ý tưởng</b><ul><li>Where did you go, and who did you travel with?</li><li>How did you travel, and how long did the journey take?</li><li>What did you see and do at your destination?</li><li>What happened that made the journey memorable?</li><li>Would you like to make the same journey again? Why?</li></ul></div>
+<div class="box"><b>🧩 Useful Structures — Cấu trúc nên dùng</b><ul><li><i>Last summer, I travelled to … with …</i></li><li><i>We set off early in the morning and arrived …</i></li><li><i>What I remember most is … because …</i></li><li><i>Although the journey was long, …</i></li><li><i>In the end, it was a trip I will never forget.</i></li></ul>
+<b>Useful Vocabulary:</b> journey, destination, set off, arrive in/at, accommodation, sightseeing, memorable, unforgettable</div>
+<button class="mic" data-speak-topic="1">🎤 Nói chủ đề này</button>
+<button class="alt" data-model="1">👀 Show Model</button>
+<div class="transcript" style="margin-top:14px">Lời bạn nói sẽ hiện ở đây…</div>
+<div class="model" style="margin-top:14px"><b>Model — Bài nói mẫu</b><p>Last summer, I travelled to Da Lat with my family. We set off early in the morning and arrived there after a long journey by coach. Our accommodation was a small hotel near the lake, so we could walk into the centre every day. What I remember most is our excursion to a waterfall outside the town. Although the path was steep, the view from the top was unforgettable. In the end, it was a trip I will never forget, and I would love to go back one day.</p></div>
+</section><script>
+(function(){
+function speak(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.92;var vs=speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.indexOf('en-GB')===0});if(vs.length)u.voice=vs[0];speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean)}
+function score(target,said){var a=norm(target),b=norm(said);if(!a.length)return 0;var hit=0,used={};a.forEach(function(w){var i=b.indexOf(w);if(i>-1&&!used[i]){hit++;used[i]=1}});return Math.round(hit/a.length*100)}
+function listen(target,out,long){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){out.textContent='Trình duyệt này chưa hỗ trợ micro. Hãy mở bài bằng Chrome và cho phép micro nhé.';return}
+var r=new SR();r.lang='en-GB';r.interimResults=true;r.continuous=!!long;var final='';
+out.textContent='🎤 Đang nghe… hãy đọc/nói ngay nhé.';
+r.onresult=function(e){var interim='';for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)final+=e.results[i][0].transcript+' ';else interim+=e.results[i][0].transcript}
+if(long){out.textContent=(final+interim).trim();out.dataset.words=norm(final+interim).length;}
+else out.textContent='Bạn đọc: “'+(final+interim).trim()+'”';};
+r.onerror=function(e){out.textContent='Chưa nghe được ('+e.error+'). Kiểm tra quyền micro rồi thử lại nhé.'};
+r.onend=function(){if(!long&&final){var s=score(target,final);out.textContent='Bạn đọc: “'+final.trim()+'” — Khớp '+s+'%'+(s>=80?' ✅ Tốt!':' — nghe mẫu rồi đọc lại nhé.')}
+if(long&&final){out.textContent=final.trim()+'\n\nSố từ: '+norm(final).length+' từ.'}};
+try{r.start()}catch(e){out.textContent='Không mở được micro. Hãy cho phép micro rồi thử lại nhé.'}}
+document.querySelectorAll('.shsp [data-say]').forEach(function(b){b.onclick=function(){speak(b.dataset.say)}});
+document.querySelectorAll('.shsp [data-shadow]').forEach(function(b){b.onclick=function(){listen(b.dataset.shadow,b.closest('.card').querySelector('.res'),false)}});
+document.querySelectorAll('.shsp [data-speak-topic]').forEach(function(b){b.onclick=function(){listen('',b.closest('.shsp').querySelector('.transcript'),true)}});
+document.querySelectorAll('.shsp [data-model]').forEach(function(b){b.onclick=function(){var m=b.closest('.shsp').querySelector('.model');var show=m.style.display!=='block';m.style.display=show?'block':'none';b.textContent=show?'🙈 Hide Model':'👀 Show Model'}});
+})();
+</script>
 <section id="report"><h2>Report Card</h2><p id="rname"></p><div class="score" id="rscore"></div><p id="rdetail"></p></section>
 </main><footer>✍️ Created by Mrs. Thanh Giang — Giáo viên tiếng Anh, Trường THPT Chuyên Thoại Ngọc Hầu, tỉnh An Giang</footer>
 <button class="scrollbtn" id="btnUp" onclick="window.scrollBy({top:-700,behavior:'smooth'})">⬆</button>
